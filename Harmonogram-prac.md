@@ -9,6 +9,7 @@
 <b>SPOTKANIE II (13 stycznia 2017):</b>
 <p></ul>
 <li>Utworzenie wiki (harmonogram, rozdział obowiązków) - Łukasz Nojszewski</li>
+<li>Stworzenie interakcji pomiędzy poszczególnymi oknami - Łukasz Nojszewski</li>
 <li>Utworzenie autoryzacji oraz rejestracji użytkownika - Daniel Karwowski</li>
 <li>Prezentacja - Daniel Karwowski</li>
 </dl></p><br>
