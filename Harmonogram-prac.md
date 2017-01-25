@@ -16,7 +16,7 @@
 <b>SPOTKANIE III (26 stycznia 2017):</b>
 <p></ul>
 <li>Uzupełnienie harmonogramu - Łukasz Nojszewski</li>
-<li> - Daniel Karwowski</li>
+<li>Wysyłanie powiadomień, tworzenie grupy muzycznej, dodawanie nowych użytkowników (tryb master/slave) - Daniel Karwowski</li>
 <li>Prezentacja - Łukasz Nojszewski</li>
 </dl></p><br>
 
@@ -26,6 +26,3 @@
 <li>Ewentualne poprawki - Daniel Karwowski</li>
 <li>Prezentacja - Daniel Karwowski</li>
 </dl></p><br>
-
-20.01.2017 - Ukończenie podstawowych funkcji aplikacji
-26.01.2017 - Ukończenie aplikacji, testy, eliminowanie ewentualnych błędów w działaniu aplikacji.
