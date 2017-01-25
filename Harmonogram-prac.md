@@ -17,13 +17,14 @@
 <b>SPOTKANIE III (26 stycznia 2017):</b>
 <p></ul>
 <li>Uzupełnienie harmonogramu - Łukasz Nojszewski</li>
-<li>Wysyłanie powiadomień, tworzenie grupy muzycznej, dodawanie nowych użytkowników (tryb master/slave) - Daniel Karwowski</li>
+<li>Tworzenie grupy muzycznej, dodawanie użytkowników do grupy, Dodawanie piosenek granych przez grupę, Ustawianie aktualnie granej piosenki oraz synchronizacja pomiędzy członkami zespołu - Daniel Karwowski</li>
 <li>Prezentacja - Łukasz Nojszewski</li>
 </dl></p><br>
 
 <b>SPOTKANIE IV (30 stycznia 2017):</b>
 <p></ul>
 <li>Testowanie aplikacji - Łukasz Nojszewski</li>
-<li>Ewentualne poprawki - Daniel Karwowski</li>
+<li>Tworzenie dokumntacji kodu - Łukasz Nojszewski</li>
+<li>Dodanie powiadomień firebase (o potwierdzeniu/odrzuceniu prośby dołączenia członka zespołu, zmianie aktualnie granej piosenki) - Daniel Karwowski</li>
 <li>Prezentacja - Daniel Karwowski</li>
 </dl></p><br>
