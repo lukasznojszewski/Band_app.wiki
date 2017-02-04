@@ -1,6 +1,6 @@
 ## **Zrzuty ekranów wykonanej aplikacji:**
 
-<img src="http://www.sklephorus.nazwa.pl/zpjj/1.png"/>
+<img src="http://www.sklephorus.nazwa.pl/zpjj/1a.png"/>
 <img src="http://www.sklephorus.nazwa.pl/zpjj/2.png"/>
 <img src="http://www.sklephorus.nazwa.pl/zpjj/3.png"/>
 <img src="http://www.sklephorus.nazwa.pl/zpjj/4.png"/>
